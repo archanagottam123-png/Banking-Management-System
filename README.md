@@ -34,6 +34,9 @@ A modern Java Full Stack banking application with a Spring Boot backend and a Re
    - `npm start`
 3. Open the app at:
    - `http://localhost:3001/login`
+  
+   - localhost:http://localhost:3001/login
+
 
 ## GitHub Push Commands
 ```bash
